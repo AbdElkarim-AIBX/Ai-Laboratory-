@@ -1,0 +1,16 @@
+# AI Detection Suite - Python Dependencies
+# Install with: pip install -r requirements.txt
+
+# --- Audio Detection ---
+librosa>=0.10.0
+numpy>=1.24.0
+
+# --- Image Detection ---
+transformers>=4.30.0
+torch>=2.0.0
+Pillow>=10.0.0
+huggingface_hub>=0.16.0
+
+# Optional: For better audio format support
+# soundfile>=0.12.0
+# audioread>=3.0.0
