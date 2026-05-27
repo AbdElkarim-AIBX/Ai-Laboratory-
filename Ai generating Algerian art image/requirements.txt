@@ -1,0 +1,17 @@
+# Algerian Heritage AI Image Generator - Dependencies
+# Install with: pip install -r requirements.txt
+
+# Core API & Image Handling
+requests>=2.31.0
+Pillow>=10.0.0
+
+# Optional: For local GPU generation (if you want to run models locally instead of Cloudflare)
+# Uncomment the lines below if you want local generation capability:
+# torch>=2.0.0
+# torchvision>=0.15.0
+# transformers>=4.30.0
+# diffusers>=0.20.0
+# accelerate>=0.20.0
+
+# Optional: For better image display in notebooks
+# ipython>=8.0.0

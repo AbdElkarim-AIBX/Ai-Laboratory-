@@ -1,0 +1,8 @@
+Style: mode
+Keywords: karakou, haik, burnous
+Pattern: berber
+Colors: sahara
+Textures: raw silk, hand-woven textile
+
+Generated Prompt:
+Algerian fashion heritage, karakou, haik, burnous as cultural symbol. Not clothing photography, but textile-inspired visual: haik draping as flowing abstract lines, karakou embroidery patterns as central medallion, burnous hood shape as curved frame. Traditional weaving patterns, embroidery motifs as abstract art. Saharan gold, coastal azure, mountain olive. Nostalgic elegance of ancestral dress traditions. Symbols: haik draping as flowing abstract lines, karakou embroidery patterns as central medallion, burnous hood shape as curved frame. Traditional patterns: Berber rug motifs, diamond shapes, zigzag protection symbols, hand of Fatima variations. Colors: terracotta, sand gold, burnt sienna, deep amber, desert rose. Textures: raw silk, hand-woven textile. This is not a photograph or literal illustration, but a symbolic design piece that evokes the feeling of Algerian heritage. The viewer should sense ancestral memory, not see a specific scene. Abstract, decorative, emotionally resonant.
