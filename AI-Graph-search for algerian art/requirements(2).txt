@@ -1,0 +1,11 @@
+# TAWRIQ - Algerian Cultural Heritage Graph Engine
+# Powered by Kimi K2.6 via Cloudflare Workers AI
+
+# Core dependencies (minimal - uses Cloudflare API, no local GPU needed)
+requests>=2.31.0
+
+# Optional: For pretty JSON display in terminal
+# rich>=13.0.0
+
+# Optional: For data validation
+# pydantic>=2.0.0

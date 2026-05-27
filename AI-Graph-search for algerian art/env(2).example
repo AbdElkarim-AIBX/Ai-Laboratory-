@@ -1,0 +1,10 @@
+# TAWRIQ - Environment Variables
+# Copy to .env and fill in your credentials
+# NEVER commit .env to git!
+
+# Cloudflare Workers AI Credentials
+CF_API_TOKEN=cfut_zxh9zwSCpuqydMP7mYt0QLyXThiopKaqC5cOEmo23703ae6e
+CF_ACCOUNT_ID=495164a0949e88bf158620ee35c42553
+
+# Optional: Hugging Face token (if using local models)
+# HF_TOKEN=hf_your_token_here
